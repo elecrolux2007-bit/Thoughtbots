@@ -1,0 +1,199 @@
+@font-face {
+    font-family: 'PPMori';
+    src: url('./Assets/PPMori-Regular-91418d3cf324f1bb683770496bf15a6f5d09a6560ce4956bc7ee6fab12505d82.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+*{
+    background-color: #201313;
+    color: #faf9f9;
+    font-family: 'PPMori';
+}
+
+.nav-bar{ 
+    display: flex;
+    position: sticky;
+    top: 0;
+}
+
+nav{
+    margin-top: 26px;
+    position: sticky;
+    top: 0;
+}
+
+nav.secondbar{
+    margin-top: 26px;
+    position: static;
+    top: 0;
+}
+
+a.nav-lnk{
+    text-decoration: none;
+    font-size: 16.84px;
+    font-weight: bold;
+    line-height: 18.216px;
+    word-spacing: -0.18px;
+    font-family: "JetBrains Mono", monospace;
+    margin: 25px;
+    margin-left: 30px;
+
+}
+
+a.nav-lnk:hover{
+    text-decoration: underline;
+}
+
+.thotbot{
+    margin-top: -30px;
+}
+
+.nav-butt{
+    margin-left: 50px;
+    margin-top: 12px;
+    font-family: "JetBrains Mono", monospace;
+    width: 230px;
+    height: 50px;
+    border-radius: 27px;
+    background-color: #e03131;
+    font-size: 18.84px;
+    font-weight: bold;
+    border: 0px none;
+}
+
+a:hover{
+    color: #ffc726;
+}
+
+#thut{
+    color: #ffe7a3;
+}
+
+a:hover#thut{
+    text-decoration: none;
+    color: #ffc726;
+}
+
+.main{
+    margin: 0 auto;
+    padding: 0;
+    width: 60vw;
+    margin-top: 150px;
+    margin-left: 250px;
+}
+
+.firsth{
+    font-size: 53.5px;
+    font-weight: bold;
+    line-height: 75.925px;
+    word-spacing: -1.08px;
+}
+
+.secondh{
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 32px;
+    line-height: 40.5px;
+    font-style: normal;
+    font-weight: normal;
+    margin-top: -17px;
+}
+
+hr{
+    border-color: #7b6e68;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.second-nav{
+    text-decoration: none;
+    font-size: 20.84px;
+    font-weight: bold;
+    line-height: 18.216px;
+    word-spacing: -0.18px;
+    font-family: "JetBrains Mono", monospace;
+    margin: 10px;
+    border: 1px solid #7b6e68;
+    padding: 15px;
+    border-radius: 30px;
+
+}
+#second-nav-unique{
+    text-decoration: none;
+    font-size: 20.84px;
+    font-weight: bold;
+    line-height: 18.216px;
+    word-spacing: -0.18px;
+    font-family: "JetBrains Mono", monospace;
+    margin: 15px;
+    text-decoration: underline dotted;
+}
+
+.info{
+    margin-top: 80px;
+}
+
+.form{
+    background-color: #2f1c1c;
+    width: 860px;
+    height: 300px;
+    border-radius: 8px;
+    color: #faf9f9;
+
+}
+.form-contents{
+    padding-left: 25px;
+    padding-right: 100px;
+    background-color: #2f1c1c;
+    color: #faf9f9;
+    font-size: 45px;
+    font-weight: bold;
+    line-height: 48.8px;
+
+}
+
+input{
+    height: 85px;
+    width: 517px;
+    background-color: #2f1c1c;
+    border: none;
+    border-bottom: 1px solid #faf9f9;
+    margin-left: 30px;
+}
+
+input::placeholder{
+    font-size: 20px;
+    padding-top: 50px;
+    color: #faf9f9;
+    line-height: 30.6px;
+}
+
+.info-head{
+    font-size: 37.5px;
+    font-weight: bold;
+    line-height: 36.225px;
+    word-spacing: -0.36px;
+}
+
+.info-para{
+    font-size: 22.25px;
+    font-weight: normal;
+    line-height: 30.375px;
+    margin-top: -10px;
+}
+
+a.info-para{
+    text-decoration: none;
+    color: #ffe7a3;
+    font-weight: bold;
+    
+}
+a.info-para2{
+    text-decoration: none;
+    font-size: 17.84px;
+    line-height: 23.76px;
+    font-weight: bold;
+    margin-right: 2px;
+    
+}
