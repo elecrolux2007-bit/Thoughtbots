@@ -18,6 +18,19 @@
     top: 0;
 }
 
+@media (max-width: 768px) {
+    .Hamburger{
+        display: flex;
+    }
+    nav{
+        display: none;
+    }
+}
+
+.Hamburger{
+    display: none;
+}
+
 nav{
     margin-top: 26px;
     position: sticky;
@@ -39,7 +52,6 @@ a.nav-lnk{
     font-family: "JetBrains Mono", monospace;
     margin: 25px;
     margin-left: 30px;
-
 }
 
 a.nav-lnk:hover{
@@ -100,7 +112,7 @@ a:hover#thut{
     margin-top: -17px;
 }
 
-hr{
+.ruless1{
     border-color: #7b6e68;
     margin-top: 30px;
     margin-bottom: 50px;
@@ -195,5 +207,68 @@ a.info-para2{
     line-height: 23.76px;
     font-weight: bold;
     margin-right: 2px;
-    
+}
+
+.numbers {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    font-size: 25px;
+    line-height: 38.25px;
+    margin: 0 auto;
+    margin-top: 7%;
+    margin-left: 30%;
+}
+
+.numbers a{
+    text-decoration: dotted underline;
+}
+
+.numbers li:hover{
+    color: #ffc726;
+}
+
+.numbers a:hover{
+    color: #ffc726;
+    text-decoration: underline;
+}
+
+.ruless{
+    margin-top: 7%;
+    color: #2f1c1c;
+    border-color: #2f1c1c;
+    border: 0.4px solid;
+}
+
+.footy-box{
+    display: flex;
+    justify-content: space-around;
+    align-items: safe;
+    margin-top: 4%;
+}
+
+.footy {
+    list-style: none;
+    font-size: 20px;
+    line-height: 30.25px;
+}
+
+.footy a{
+    text-decoration: dotted underline;
+}
+
+.footy li:hover{
+    color: #ffc726;
+}
+
+.footy a:hover{
+    color: #ffc726;
+    text-decoration: none;
+}
+
+.finally{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 50px;
+    align-items: center;
 }
