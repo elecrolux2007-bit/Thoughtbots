@@ -10,37 +10,40 @@
     background-color: #201313;
     color: #faf9f9;
     font-family: 'PPMori';
+    box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
 }
 
 .nav-bar{ 
     display: flex;
+    align-items: center;
     position: sticky;
     top: 0;
+    z-index: 100;
+    flex-wrap: wrap;
+    padding: 8px 60px;
+    gap: 10px;
 }
 
-@media (max-width: 768px) {
-    .Hamburger{
-        display: flex;
-    }
-    nav{
-        display: none;
-    }
-}
-
-.Hamburger{
-    display: none;
+.thotbot{
+    width: 230px;
+    height: auto;
+    flex-shrink: 0;
 }
 
 nav{
-    margin-top: 26px;
-    position: sticky;
-    top: 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
 }
 
 nav.secondbar{
-    margin-top: 26px;
-    position: static;
-    top: 0;
+    flex-wrap: wrap;
+    row-gap: 10px;
 }
 
 a.nav-lnk{
@@ -58,21 +61,18 @@ a.nav-lnk:hover{
     text-decoration: underline;
 }
 
-.thotbot{
-    margin-top: -30px;
-}
-
 .nav-butt{
-    margin-left: 50px;
-    margin-top: 12px;
+    margin-left: auto;
     font-family: "JetBrains Mono", monospace;
     width: 230px;
     height: 50px;
-    border-radius: 27px;
-    background-color: #e03131;
+    border-radius: 999px;
+    background-color: #e2432e;
     font-size: 18.84px;
     font-weight: bold;
     border: 0px none;
+    cursor: pointer;
+    flex-shrink: 0;
 }
 
 a:hover{
@@ -88,25 +88,61 @@ a:hover#thut{
     color: #ffc726;
 }
 
+/* Hamburger button, hidden by default on larger screens */
+.Hamburger{
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #7b6e68;
+    border-radius: 8px;
+    background-color: transparent;
+    cursor: pointer;
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+.Hamburger span{
+    display: block;
+    width: 22px;
+    height: 2px;
+    background-color: #faf9f9;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.Hamburger.is-active span:nth-child(1){
+    transform: translateY(7px) rotate(45deg);
+}
+.Hamburger.is-active span:nth-child(2){
+    opacity: 0;
+}
+.Hamburger.is-active span:nth-child(3){
+    transform: translateY(-7px) rotate(-45deg);
+}
+
 .main{
     margin: 0 auto;
-    padding: 0;
-    width: 60vw;
-    margin-top: 150px;
-    margin-left: 250px;
+    padding: 0 40px;
+    width: 100%;
+    max-width: 1100px;
+    margin-top: 100px;
 }
 
 .firsth{
-    font-size: 53.5px;
-    font-weight: bold;
-    line-height: 75.925px;
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(28px, 5.2vw, 58px);
+    font-weight: 700;
+    line-height: 1.15;
     word-spacing: -1.08px;
 }
 
 .secondh{
     font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 32px;
-    line-height: 40.5px;
+    font-size: clamp(18px, 3vw, 32px);
+    line-height: 1.3;
     font-style: normal;
     font-weight: normal;
     margin-top: -17px;
@@ -120,104 +156,121 @@ a:hover#thut{
 
 .second-nav{
     text-decoration: none;
-    font-size: 20.84px;
+    font-size: clamp(15px, 2vw, 20.84px);
     font-weight: bold;
     line-height: 18.216px;
     word-spacing: -0.18px;
     font-family: "JetBrains Mono", monospace;
-    margin: 10px;
+    margin: 6px;
     border: 1px solid #7b6e68;
-    padding: 15px;
-    border-radius: 30px;
-
+    padding: 14px 22px;
+    border-radius: 999px;
+    display: inline-block;
 }
+
 #second-nav-unique{
     text-decoration: none;
-    font-size: 20.84px;
+    font-size: clamp(15px, 2vw, 20.84px);
     font-weight: bold;
     line-height: 18.216px;
     word-spacing: -0.18px;
     font-family: "JetBrains Mono", monospace;
-    margin: 15px;
+    margin: 15px 6px;
     text-decoration: underline dotted;
+    display: inline-block;
 }
 
 .info{
-    margin-top: 80px;
+    margin-top: 100px;
 }
 
 .form{
     background-color: #2f1c1c;
-    width: 860px;
-    height: 300px;
+    width: 100%;
+    max-width: 860px;
+    padding: 40px;
     border-radius: 8px;
     color: #faf9f9;
-
 }
+
 .form-contents{
-    padding-left: 25px;
-    padding-right: 100px;
+    padding-left: 0;
+    padding-right: 0;
     background-color: #2f1c1c;
     color: #faf9f9;
-    font-size: 45px;
-    font-weight: bold;
-    line-height: 48.8px;
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(24px, 4vw, 45px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
 
+.form h1:first-child{
+    background-color: #2f1c1c;
 }
 
 input{
-    height: 85px;
-    width: 517px;
+    height: 60px;
+    width: 100%;
+    max-width: 450px;
     background-color: #2f1c1c;
     border: none;
     border-bottom: 1px solid #faf9f9;
-    margin-left: 30px;
+    margin: 0;
 }
 
 input::placeholder{
-    font-size: 20px;
-    padding-top: 50px;
+    font-size: 18px;
     color: #faf9f9;
     line-height: 30.6px;
 }
 
+.form button.nav-butt{
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
 .info-head{
-    font-size: 37.5px;
-    font-weight: bold;
-    line-height: 36.225px;
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(22px, 3.2vw, 36px);
+    font-weight: 700;
+    line-height: 1.25;
     word-spacing: -0.36px;
 }
 
 .info-para{
-    font-size: 22.25px;
+    font-size: clamp(16px, 2vw, 22.25px);
     font-weight: normal;
-    line-height: 30.375px;
-    margin-top: -10px;
+    line-height: 1.4;
+    margin-top: 10px;
 }
 
 a.info-para{
     text-decoration: none;
     color: #ffe7a3;
     font-weight: bold;
-    
 }
+
 a.info-para2{
     text-decoration: none;
-    font-size: 17.84px;
+    font-size: clamp(14px, 1.6vw, 17.84px);
     line-height: 23.76px;
     font-weight: bold;
     margin-right: 2px;
+    display: inline-block;
 }
 
 .numbers {
     list-style: none;
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 20px;
-    font-size: 25px;
+    font-size: 20px;
     line-height: 38.25px;
     margin: 0 auto;
     margin-top: 7%;
-    margin-left: 30%;
+    padding: 0;
 }
 
 .numbers a{
@@ -240,17 +293,29 @@ a.info-para2{
     border: 0.4px solid;
 }
 
+footer{
+    padding: 0 60px;
+}
+
 .footy-box{
     display: flex;
-    justify-content: space-around;
-    align-items: safe;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
     margin-top: 4%;
+}
+
+.footy-box img{
+    width: 260px;
+    margin-left: 0 !important;
 }
 
 .footy {
     list-style: none;
-    font-size: 20px;
+    font-size: 18px;
     line-height: 30.25px;
+    padding: 0;
 }
 
 .footy a{
@@ -268,7 +333,143 @@ a.info-para2{
 
 .finally{
     display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
     justify-content: space-between;
-    margin: 10px 50px;
-    align-items: center;
+    margin: 10px 0 30px;
+    align-items: flex-start;
+}
+
+.finally p{
+    width: 100% !important;
+    max-width: 430px;
+    font-size: 15px !important;
+}
+
+.finally .footy{
+    line-height: 24px !important;
+}
+
+/* ============ Responsive breakpoints ============ */
+
+@media (max-width: 1300px){
+    /* The 5-link desktop nav plus logo and button needs ~1250-1350px to
+       fit on one row. Below that, collapse to the hamburger instead of
+       letting it wrap into a messy multi-row header. */
+    .Hamburger{
+        display: flex;
+    }
+
+    nav#siteNav{
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        margin-top: 15px;
+    }
+
+    nav#siteNav.nav-open{
+        display: flex;
+    }
+
+    a.nav-lnk{
+        margin: 8px 0;
+    }
+
+    .nav-butt{
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 1024px){
+    .main{
+        margin-top: 80px;
+    }
+
+    .nav-bar{
+        padding: 10px 24px;
+    }
+}
+
+@media (max-width: 768px){
+    .nav-butt{
+        margin-left: 0;
+    }
+
+    .thotbot{
+        width: 190px;
+    }
+
+    .main{
+        padding: 0 24px;
+        margin-top: 40px;
+    }
+
+    .second-nav, #second-nav-unique{
+        margin: 4px;
+    }
+
+    .form{
+        padding: 25px;
+    }
+
+    input{
+        max-width: 100%;
+    }
+
+    .form button.nav-butt{
+        margin-left: 0;
+        width: 100%;
+    }
+
+    footer{
+        padding: 0 24px;
+    }
+
+    .footy-box{
+        justify-content: flex-start;
+    }
+
+    .finally{
+        margin: 10px 0 30px;
+    }
+}
+
+@media (max-width: 480px){
+    .nav-bar{
+        padding: 10px 16px;
+    }
+
+    .thotbot{
+        width: 120px;
+    }
+
+    .nav-butt{
+        width: auto;
+        height: auto;
+        padding: 10px 18px;
+        font-size: 14px;
+        border-radius: 20px;
+    }
+
+    .main{
+        padding: 0 16px;
+    }
+
+    .second-nav{
+        font-size: 14px;
+        padding: 10px 12px;
+    }
+
+    .numbers{
+        gap: 10px;
+        font-size: 17px;
+    }
+
+    footer{
+        padding: 0 16px;
+    }
+
+    .footy-box img{
+        width: 200px;
+    }
 }

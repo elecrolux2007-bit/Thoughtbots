@@ -16,7 +16,7 @@
 <body>
     <div class="nav-bar">
         <img src="./Assets/Screenshot__97_-removebg-preview.png" alt="" width="260px" height="110px" class="thotbot">
-        <nav>
+        <nav id="siteNav">
             <a href="" class="nav-lnk">Services &#9660;</a>
             <a href="" class="nav-lnk">Industries &#9660;</a>
             <a href="" class="nav-lnk">Case Studies</a>
@@ -25,7 +25,11 @@
         </nav>
         <button class="nav-butt">Let's get started!</button> 
 
-        <img src="" alt="" class="Hamburger">
+        <button type="button" class="Hamburger" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="siteNav">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
     </div>
 
     <div class="main">
@@ -186,5 +190,15 @@
             </div>
         </div>
     </footer>
+
+    <script>
+        const hamburgerBtn = document.getElementById('hamburgerBtn');
+        const siteNav = document.getElementById('siteNav');
+        hamburgerBtn.addEventListener('click', () => {
+            const isOpen = siteNav.classList.toggle('nav-open');
+            hamburgerBtn.classList.toggle('is-active', isOpen);
+            hamburgerBtn.setAttribute('aria-expanded', isOpen);
+        });
+    </script>
 </body>
 </html>
