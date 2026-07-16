@@ -352,10 +352,33 @@ footer{
 
 /* ============ Responsive breakpoints ============ */
 
-@media (max-width: 1300px){
-    /* The 5-link desktop nav plus logo and button needs ~1250-1350px to
-       fit on one row. Below that, collapse to the hamburger instead of
-       letting it wrap into a messy multi-row header. */
+@media (max-width: 1024px){
+    .main{
+        margin-top: 80px;
+    }
+
+    .nav-bar{
+        padding: 10px 24px;
+    }
+
+    .thotbot{
+        width: 200px;
+    }
+
+    a.nav-lnk{
+        font-size: 14px;
+        margin: 10px 12px;
+    }
+
+    .nav-butt{
+        width: 190px;
+        height: 46px;
+        font-size: 16px;
+        margin-left: 10px;
+    }
+}
+
+@media (max-width: 768px){
     .Hamburger{
         display: flex;
     }
@@ -377,20 +400,9 @@ footer{
 
     .nav-butt{
         margin-top: 10px;
-    }
-}
-
-@media (max-width: 1024px){
-    .main{
-        margin-top: 80px;
+        margin-left: 0;
     }
 
-    .nav-bar{
-        padding: 10px 24px;
-    }
-}
-
-@media (max-width: 768px){
     .nav-butt{
         margin-left: 0;
     }
